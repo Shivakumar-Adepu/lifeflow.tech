@@ -1,0 +1,330 @@
+{
+ "groups": [
+  {
+   "id": "indoor",
+   "name": "Indoor Lighting"
+  },
+  {
+   "id": "industry",
+   "name": "Industry Lighting"
+  },
+  {
+   "id": "outdoor",
+   "name": "Outdoor Lighting"
+  }
+ ],
+ "categories": [
+  {
+   "id": "gridlights",
+   "group": "indoor",
+   "name": "Gridlights",
+   "order": 0,
+   "count": 11,
+   "image": "assets/product-images/epic-1-gl2102-surface-gridlight-1x1.webp"
+  },
+  {
+   "id": "downlights",
+   "group": "indoor",
+   "name": "Downlights",
+   "order": 1,
+   "count": 16,
+   "image": "assets/product-images/swank-r-dl1003-recesssed-downlighters-7-10-15-w.webp"
+  },
+  {
+   "id": "channels",
+   "group": "indoor",
+   "name": "Channels",
+   "order": 2,
+   "count": 22,
+   "image": "assets/product-images/lineage-r-cl4535-recessed-channel.webp"
+  },
+  {
+   "id": "architecturals",
+   "group": "indoor",
+   "name": "Architecturals",
+   "order": 3,
+   "count": 16,
+   "image": "assets/product-images/fabia-ar0301ud-suspended-updown-architectural-light.webp"
+  },
+  {
+   "id": "battens",
+   "group": "indoor",
+   "name": "Battens",
+   "order": 4,
+   "count": 2,
+   "image": "assets/product-images/al-saber-20w-bt9002-aluminium-commercial-batten.webp"
+  },
+  {
+   "id": "strip-lights",
+   "group": "indoor",
+   "name": "Strip Lights",
+   "order": 5,
+   "count": 1,
+   "image": "assets/product-images/bandstorm-striplight.webp"
+  },
+  {
+   "id": "spotlights",
+   "group": "indoor",
+   "name": "Spotlights",
+   "order": 6,
+   "count": 10,
+   "image": "assets/product-images/meteor-1-sl3000-deep-inset-fixed-spotlight.webp"
+  },
+  {
+   "id": "cylinder-spots",
+   "group": "indoor",
+   "name": "Cylinder Spots",
+   "order": 7,
+   "count": 5,
+   "image": "assets/product-images/meteor-v-sl3041-suspended-srface-pendant-spotlight-50-dia.webp"
+  },
+  {
+   "id": "laser-spots",
+   "group": "indoor",
+   "name": "Laser Spots",
+   "order": 8,
+   "count": 15,
+   "image": "assets/product-images/meteor-1-square-sm3051-2w-laser-spot-light.webp"
+  },
+  {
+   "id": "gimballs",
+   "group": "indoor",
+   "name": "Gimballs",
+   "order": 9,
+   "count": 1,
+   "image": "assets/product-images/vantage-gm9042-2x12w-gimball.webp"
+  },
+  {
+   "id": "track-lights",
+   "group": "indoor",
+   "name": "Track Lights",
+   "order": 10,
+   "count": 3,
+   "image": "assets/product-images/omnisense-tl1102-track-light-10w.webp"
+  },
+  {
+   "id": "magnetic-series",
+   "group": "indoor",
+   "name": "Magnetic Series",
+   "order": 11,
+   "count": 7,
+   "image": "assets/product-images/meteor-1-square-sl3065-3067-magnetic-laser-spot-light.webp"
+  },
+  {
+   "id": "wired-sensors",
+   "group": "indoor",
+   "name": "Wired Sensors",
+   "order": 12,
+   "count": 3,
+   "image": "assets/product-images/wired-recess-pir-standalone-sensor-se6303.webp"
+  },
+  {
+   "id": "iot-sensors",
+   "group": "indoor",
+   "name": "IoT Sensors",
+   "order": 13,
+   "count": 7,
+   "image": "assets/product-images/iot-light-integrated-pir-sensor-se3321.webp"
+  },
+  {
+   "id": "ble-controls",
+   "group": "indoor",
+   "name": "BLE Controls",
+   "order": 14,
+   "count": 2,
+   "image": "assets/product-images/iot-gateway.webp"
+  },
+  {
+   "id": "cob-highbay",
+   "group": "industry",
+   "name": "COB Highbay",
+   "order": 0,
+   "count": 5,
+   "image": "assets/product-images/baystorm-1-hb0901-cob-highbay-40w-50w.webp"
+  },
+  {
+   "id": "smd-highbays",
+   "group": "industry",
+   "name": "SMD Highbays",
+   "order": 1,
+   "count": 4,
+   "image": "assets/product-images/baystorm-2-hb0932-modular-smd-highbay-80-100-w.webp"
+  },
+  {
+   "id": "linear-highbays",
+   "group": "industry",
+   "name": "Linear Highbays",
+   "order": 2,
+   "count": 4,
+   "image": "assets/product-images/baystorm-1-hb0926-modular-smd-linear-highbay-40-50-w.webp"
+  },
+  {
+   "id": "ufo-highbays",
+   "group": "industry",
+   "name": "UFO Highbays",
+   "order": 3,
+   "count": 3,
+   "image": "assets/product-images/baystorm-1-hb0941-ufo-highbay-80-100-w.webp"
+  },
+  {
+   "id": "battens-trunks",
+   "group": "industry",
+   "name": "Battens & Trunks",
+   "order": 4,
+   "count": 4,
+   "image": "assets/product-images/saber-bt9003-industrial-batten.webp"
+  },
+  {
+   "id": "well-glass",
+   "group": "industry",
+   "name": "Well Glass",
+   "order": 5,
+   "count": 2,
+   "image": "assets/product-images/baystar-wg1911-wg1912-well-glass.webp"
+  },
+  {
+   "id": "floodlights",
+   "group": "industry",
+   "name": "Floodlights",
+   "order": 6,
+   "count": 3,
+   "image": "assets/product-images/fl0705-72w-fl0702-20w-fl0703-30w-fl0704-50w-smd-floodstorm-f.webp"
+  },
+  {
+   "id": "cob-floodlights",
+   "group": "industry",
+   "name": "COB Floodlights",
+   "order": 7,
+   "count": 5,
+   "image": "assets/product-images/cob-floodstorm-1-fl0901-cob-floodlight-40-50w.webp"
+  },
+  {
+   "id": "modular-floodlights",
+   "group": "industry",
+   "name": "Modular Floodlights",
+   "order": 8,
+   "count": 5,
+   "image": "assets/product-images/smd-floodstorm-1-fl0926-smd-floodlight-40-50w.webp"
+  },
+  {
+   "id": "cleanroom-bocr",
+   "group": "industry",
+   "name": "Cleanroom BOCR",
+   "order": 9,
+   "count": 10,
+   "image": "assets/product-images/epic-cleanroom-cr2050-bocr-1x1-pc.webp"
+  },
+  {
+   "id": "cleanroom-tocr",
+   "group": "industry",
+   "name": "Cleanroom TOCR",
+   "order": 10,
+   "count": 10,
+   "image": "assets/product-images/epic-cleanroom-cr2060pc-tocr-1x1-pc.webp"
+  },
+  {
+   "id": "flameproof-cleanrooms",
+   "group": "industry",
+   "name": "Flameproof Cleanrooms",
+   "order": 11,
+   "count": 10,
+   "image": "assets/product-images/epic-flameproof-cleanroom-cr2080pc-tocr-1x1-pc.webp"
+  },
+  {
+   "id": "flameproof-well-glass",
+   "group": "industry",
+   "name": "Flameproof Well Glass",
+   "order": 12,
+   "count": 1,
+   "image": "assets/product-images/baystar-2-wg1916-wg1917-flameproof-wellglass.webp"
+  },
+  {
+   "id": "flameproof-floodlights",
+   "group": "industry",
+   "name": "Flameproof Floodlights",
+   "order": 13,
+   "count": 3,
+   "image": "assets/product-images/floodstorm-fl0751-flameproofbaystorm-3-modular-smd-highbay-f.webp"
+  },
+  {
+   "id": "flameproof-streetlights",
+   "group": "industry",
+   "name": "Flameproof Streetlights",
+   "order": 14,
+   "count": 1,
+   "image": "assets/product-images/optimus-st0851-st0852-flameproof-streetlight.webp"
+  },
+  {
+   "id": "flameproof-reactor-light",
+   "group": "industry",
+   "name": "Flameproof Reactor Light",
+   "order": 15,
+   "count": 1,
+   "image": "assets/product-images/rl0922-flameproof-reactor-light.webp"
+  },
+  {
+   "id": "flameproof-linear-lights",
+   "group": "industry",
+   "name": "Flameproof Linear Lights",
+   "order": 16,
+   "count": 1,
+   "image": "assets/product-images/cl1271-flameproof-linear-light.webp"
+  },
+  {
+   "id": "streetlights",
+   "group": "outdoor",
+   "name": "Streetlights",
+   "order": 0,
+   "count": 6,
+   "image": "assets/product-images/st0803-50-72w-st0801-18-24w-optimus-1-smd-streetlight-st0802.webp"
+  },
+  {
+   "id": "bollards",
+   "group": "outdoor",
+   "name": "Bollards",
+   "order": 1,
+   "count": 9,
+   "image": "assets/product-images/led-bollard-bo6101.webp"
+  },
+  {
+   "id": "postops",
+   "group": "outdoor",
+   "name": "Postops",
+   "order": 2,
+   "count": 10,
+   "image": "assets/product-images/led-postop-pt6063.webp"
+  },
+  {
+   "id": "bushlight",
+   "group": "outdoor",
+   "name": "Bushlight",
+   "order": 3,
+   "count": 4,
+   "image": "assets/product-images/led-bush-light-bl6002-bl6003.webp"
+  },
+  {
+   "id": "wall-light",
+   "group": "outdoor",
+   "name": "Wall Light",
+   "order": 4,
+   "count": 6,
+   "image": "assets/product-images/wall-light-wl6041.webp"
+  },
+  {
+   "id": "step-light",
+   "group": "outdoor",
+   "name": "Step Light",
+   "order": 5,
+   "count": 4,
+   "image": "assets/product-images/steplight-sp6031.webp"
+  },
+  {
+   "id": "wallwasher",
+   "group": "outdoor",
+   "name": "Wallwasher",
+   "order": 6,
+   "count": 3,
+   "image": "assets/product-images/wall-light-wl6041-2.webp"
+  }
+ ]
+}

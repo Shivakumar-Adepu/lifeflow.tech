@@ -1,0 +1,42 @@
+LOGO FILE NAMES (put the files in this folder, exactly these names)
+Use transparent PNG files. Any logo without a file shows a letter tile instead.
+If a logo is SVG/WEBP/JPG, keep its extension and edit the "logo" path for that company in data/companies.json.
+
+amazon.png    <- Amazon
+amazon-tablespace.png    <- Amazon – Tablespace
+awfis.png    <- Awfis
+citrin-cooperman.png    <- Citrin Cooperman
+amd.png    <- AMD
+msd.png    <- MSD
+zelis.png    <- Zelis
+clean-harbors.png    <- Clean Harbors
+hsbc.png    <- HSBC
+vanguard.png    <- Vanguard
+wework.png    <- Wework
+cortiva.png    <- Cortiva
+fabex.png    <- Fabex
+deloitte.png    <- Deloitte
+dollar.png    <- Dollar
+paytm.png    <- Paytm
+standard-chartered-bank.png    <- Standard Chartered Bank
+tcs.png    <- TCS
+sutherland.png    <- Sutherland
+photon-interactive-private-limited.png    <- Photon Interactive Private Limited
+jpmc.png    <- JPMC
+medha-servo-drives.png    <- Medha Servo Drives
+arrise.png    <- Arrise
+care-hospital.png    <- Care Hospital
+mphasis.png    <- Mphasis
+tech-mahindra.png    <- Tech Mahindra
+ameriprise.png    <- Ameriprise
+cohance.png    <- Cohance
+hexaware-technologies-limited.png    <- Hexaware Technologies Limited
+ryan.png    <- Ryan
+quantum-analytics-private-limited.png    <- Quantum Analytics Private Limited
+sattva.png    <- Sattva
+planful.png    <- Planful
+altimetrik.png    <- Altimetrik
+vistex-asia-pacific-pvt-ltd.png    <- Vistex Asia-Pacific Pvt Ltd
+cbre.png    <- CBRE
+vestian.png    <- Vestian
+jll.png    <- JLL

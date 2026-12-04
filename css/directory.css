@@ -1,0 +1,23 @@
+/* Extra styles for the sub-pages. Loaded AFTER style.css so it reuses its variables, buttons, chips and header. */
+body.sub{padding-top:84px}
+.page-head{padding:56px 0 28px}.page-head h1{font-size:clamp(44px,6vw,80px);margin-bottom:10px}.page-head p{color:var(--mu);max-width:620px;margin:0}
+.crumbs{font-size:14px;color:var(--mu);margin-bottom:18px}.crumbs a:hover,.lnk{color:var(--am)}.lnk:hover{text-decoration:underline}
+.tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:8px 0 14px}
+.search{flex:1 1 320px;position:relative}.search input{width:100%;background:var(--bg2);border:1px solid var(--bd);border-radius:99px;padding:14px 20px 14px 48px;color:var(--ink)}.search input:focus{border-color:var(--am);outline:0}.search::before{content:"⌕";position:absolute;left:19px;top:50%;transform:translateY(-52%);color:var(--mu);font-size:22px}
+#count{color:var(--mu);font-size:14px;margin:6px 0 22px}.chips[hidden]{display:none}
+.dir{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:90px}
+.co{position:relative;display:flex;flex-direction:column;gap:8px;background:var(--bg2);border:1px solid var(--bd);border-radius:20px;padding:20px;cursor:default;pointer-events:none;user-select:none}
+.co h3{font-size:24px;margin-top:6px}.co p{margin:0;color:var(--mu);font-size:14px}
+.lg,.xl{display:grid;place-items:center;background:var(--bg);border:1px solid var(--bd);border-radius:16px;overflow:hidden}.lg{width:100%;height:110px;padding:14px 20px}.xl{width:96px;height:96px;flex:none}.lg img{width:100%;height:100%;max-width:100%;max-height:82px;object-fit:contain}.xl img{max-width:80%;max-height:80%;object-fit:contain}
+.mono{font:400 28px 'Instrument Serif',Georgia,serif;color:var(--am)}.xl .mono{font-size:40px}
+.flag{align-self:flex-start;margin-top:8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#ffd08a;border:1px solid #ffb45466;border-radius:99px;padding:3px 10px}
+.empty{grid-column:1/-1;color:var(--mu)}.pend{color:var(--mu);font-style:normal;opacity:.8}
+.detail{max-width:820px;padding:40px 0 100px}.dh{display:flex;gap:24px;align-items:center;margin-bottom:34px}.dh h1{font-size:clamp(36px,5vw,64px)}
+.facts{display:grid;gap:12px;margin:0 0 34px}.facts>div{background:var(--bg2);border:1px solid var(--bd);border-radius:14px;padding:16px 20px}.facts dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}.facts dd{margin:4px 0 0}
+.detail h2{font-size:34px;margin-bottom:8px}.detail p{color:#d8d1c6}.flagbox{border:1px solid #ffb45455;background:#ffb4540d;border-radius:12px;padding:12px 16px;font-size:15px}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:44px}
+@media(max-width:1000px){.dir{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.dir{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.dir{grid-template-columns:1fr}.dh{flex-direction:column;align-items:flex-start}}
+
+.lg:has(img),.xl:has(img){background:#fff}

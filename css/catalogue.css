@@ -1,0 +1,22 @@
+/* Product catalogue pages (catalogue.html, products.html, product.html). Loaded after style.css + directory.css. */
+.light{background:linear-gradient(150deg,#f6f4f1,#dcd8d1)}
+.gtabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}.gtabs button{background:transparent;color:var(--ink);border:1px solid #fff4;border-radius:99px;padding:9px 22px}.gtabs button.on{background:var(--am);color:#1a1205;border-color:var(--am)}.gtabs small{opacity:.7;margin-left:6px}
+.kgroup{margin:0 0 70px}.kgroup>h2{font-size:clamp(32px,4vw,48px);margin-bottom:6px}.kgroup>p{color:var(--mu);margin:0 0 22px}
+.kcats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.kcat{display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--bd);border-radius:20px;overflow:hidden;transition:.3s}.kcat:hover{border-color:var(--am);transform:translateY(-4px);box-shadow:0 18px 40px #0006}
+.kcat .im,.kcard .im{display:grid;place-items:center;aspect-ratio:4/3;padding:16px;overflow:hidden}.kcat .im img,.kcard .im img{width:100%;height:100%;object-fit:contain;transition:transform .5s}.kcat:hover img,.kcard:hover img{transform:scale(1.06)}
+.kcat .bd{padding:16px 20px 20px}.kcat h3{font-size:26px}.kcat small{color:var(--mu);font-size:13px;display:block;margin:2px 0 12px}.go{color:var(--am);font-size:14px;font-weight:700}
+.kgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:90px}
+.kcard{display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--bd);border-radius:20px;overflow:hidden;transition:.3s}.kcard:hover{border-color:var(--am);transform:translateY(-4px);box-shadow:0 18px 40px #0006}
+.kcard .bd{padding:16px 18px 20px;display:flex;flex-direction:column;gap:4px;flex:1}.kcard small{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--am)}.kcard h3{font-size:25px;line-height:1.1}.kcard p{margin:0;color:var(--mu);font-size:13px}
+.meta{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 10px}.meta span{font-size:12px;border:1px solid var(--bd);border-radius:99px;padding:2px 10px;color:#cfc8bc}.kcard .go{margin-top:auto}
+.kd{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:start;padding:34px 0 40px}.kd .im{border-radius:26px;display:grid;place-items:center;aspect-ratio:1/1;padding:30px;box-shadow:0 30px 80px #0008}.kd .im img{max-width:100%;max-height:100%;object-fit:contain}
+.kd h1{font-size:clamp(38px,5vw,64px);margin:4px 0 6px}.kd .sub{color:var(--am);margin:0 0 16px}.kd p{color:#d8d1c6}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:18px 0}.badges div{background:var(--bg2);border:1px solid var(--bd);border-radius:14px;padding:10px 14px}.badges b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);font-weight:500}.badges span{font-size:15px}
+.ksec{margin:0 0 44px}.ksec h2{font-size:34px;margin-bottom:14px}
+.tbl{overflow-x:auto;border:1px solid var(--bd);border-radius:16px}.tbl table{border-collapse:collapse;width:100%;font-size:14px}.tbl th,.tbl td{text-align:left;padding:11px 16px;border-bottom:1px solid var(--bd);white-space:nowrap}.tbl th{background:var(--bg2);color:var(--mu);font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.tbl tr:last-child td{border-bottom:0}.tbl td:first-child{font-family:ui-monospace,Consolas,monospace;color:var(--am)}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:10px}.specs div{display:flex;justify-content:space-between;gap:16px;background:var(--bg2);border:1px solid var(--bd);border-radius:12px;padding:12px 16px}.specs dt{color:var(--mu);font-size:13px;text-transform:uppercase;letter-spacing:.06em}.specs dd{margin:0;text-align:right}
+.refbox{border:1px dashed #ffb45466;background:#ffb4540d;border-radius:16px;padding:16px 20px;font-size:14px;color:#d8d1c6;margin-bottom:44px}.refbox b{color:var(--am)}
+@media(max-width:1000px){.kcats,.kgrid{grid-template-columns:repeat(3,1fr)}.kd{grid-template-columns:1fr}}
+@media(max-width:700px){.kcats,.kgrid{grid-template-columns:1fr 1fr}.specs{grid-template-columns:1fr}}
+@media(max-width:440px){.kcats,.kgrid{grid-template-columns:1fr}}
