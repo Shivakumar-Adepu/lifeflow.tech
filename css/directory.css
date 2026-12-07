@@ -1,5 +1,5 @@
 /* Extra styles for the sub-pages. Loaded AFTER style.css so it reuses its variables, buttons, chips and header. */
-body.sub{padding-top:84px}
+body.sub{padding-top:96px}
 .page-head{padding:56px 0 28px}.page-head h1{font-size:clamp(44px,6vw,80px);margin-bottom:10px}.page-head p{color:var(--mu);max-width:620px;margin:0}
 .crumbs{font-size:14px;color:var(--mu);margin-bottom:18px}.crumbs a:hover,.lnk{color:var(--am)}.lnk:hover{text-decoration:underline}
 .tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:8px 0 14px}
