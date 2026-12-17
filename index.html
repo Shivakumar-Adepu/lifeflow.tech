@@ -1,41 +1,180 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>LifeFlo Technologies – Lighting Design, Custom Fixtures and Automation</title>
-<meta name="description" content="Award-winning lighting design firm: design consulting, custom fixtures, sales and lighting automation.">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5"></head><body>
-<header id="top"><div class="nav"><a class="logo" href="#top"><img class="logo-img" src="assets/lifeflo-logo.png" alt="LifeFlo Technologies"></a>
-<nav id="menu" aria-label="Main"><a href="#services">Services</a><a href="#lab">Light lab</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#clients">Clients</a><a href="catalogue.html">Catalogue</a><a class="btn sm" href="#contact">Start a project</a></nav><button class="burger" id="bg" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<html lang="en">
 
-<section class="hero" id="hero"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=75" data-fb="https://loremflickr.com/2000/1200/hotel,lobby,lighting?lock=2" alt="Hotel lobby lit by warm architectural lighting" width="2000" height="1200"><div class="shade"></div><div class="glow"></div>
-<div class="hc"><span class="tag">Lighting design studio</span><h1>Creative flow,<br><em>lit with intent.</em></h1><p>We design, build and automate lighting that shapes how people feel in a space. Move your cursor and see it in action.</p><div class="cta"><a class="btn" href="#projects">See our work</a><a class="btn ghost" href="#lab">Try the light lab</a></div></div><a class="scroll" href="#services" aria-label="Scroll down">Scroll ↓</a></section>
+<head>
+    <meta charset="utf-8">
+    <title>LifeFlo Technologies – Lighting Design, Custom Fixtures and Automation</title>
+    <meta name="description"
+        content="Award-winning lighting design firm: design consulting, custom fixtures, sales and lighting automation.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=5">
+</head>
 
-<div class="marq" aria-label="Our clients"><div class="mt" id="mq"></div></div>
+<body>
+    <header id="top">
+        <div class="nav"><a class="logo" href="#top"><img class="logo-img" src="assets/lifeflo-logo.png"
+                    alt="LifeFlo Technologies"></a>
+            <nav id="menu" aria-label="Main"><a href="#services">Services</a><a href="#lab">Light lab</a><a
+                    href="#projects">Projects</a><a href="#about">About</a><a href="#clients">Clients</a><a <button
+                    class="burger" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
+                    href="catalogue.html">Catalogue</a><a class="btn sm" href="#contact">Connect with us</a></nav>
+        </div>
+    </header>
 
-<section id="services" class="sec"><div class="wrap"><div class="sh rv"><span class="tag">What we offer</span><h2>Everything light, <em>under one roof.</em></h2><p>From the first sketch to the final control scene, one team takes care of your lighting end to end.</p></div><div class="svc" id="svc"></div></div></section>
+    <section class="hero" id="hero"><img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=75"
+            data-fb="https://loremflickr.com/2000/1200/hotel,lobby,lighting?lock=2"
+            alt="Hotel lobby lit by warm architectural lighting" width="2000" height="1200">
+        <div class="shade"></div>
+        <div class="glow"></div>
+        <div class="hc"><span class="tag">Lighting design studio</span>
+            <h1>Creative flow,<br><em>lit with intent.</em></h1>
+            <p>We design, build and automate lighting that shapes how people feel in a space. Move your cursor and see
+                it in action.</p>
+            <div class="cta"><a class="btn" href="#projects">See our work</a><a class="btn ghost" href="#lab">Try the
+                    light lab</a></div>
+        </div><a class="scroll" href="#services" aria-label="Scroll down">Scroll ↓</a>
+    </section>
 
-<section id="lab" class="sec dark"><div class="wrap lab"><div class="rv"><span class="tag">Light lab</span><h2>Feel the <em>difference.</em></h2><p>The same room feels completely different under different light. Drag the sliders to see how colour temperature and brightness change the mood.</p>
-<label class="sl">Colour temperature <b id="kv">2700K</b><input type="range" id="kt" min="2200" max="6500" step="100" value="2700"></label>
-<label class="sl">Brightness <b id="bv">80%</b><input type="range" id="br" min="10" max="100" value="80"></label>
-<div class="mood" id="mood"></div><div class="pre"><button data-k="2400" data-b="55">Cosy dinner</button><button data-k="3500" data-b="95">Boutique retail</button><button data-k="4500" data-b="90">Focused work</button><button data-k="6200" data-b="100">Daylight</button></div></div>
-<div class="room rv"><img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=75" data-fb="https://loremflickr.com/1200/900/livingroom,interior?lock=8" alt="Living room used to demonstrate lighting moods" width="1200" height="900"><i class="tint" id="tint"></i><i class="dim" id="dim"></i></div></div></section>
+    <div class="marq" aria-label="Our clients">
+        <div class="mt" id="mq"></div>
+    </div>
 
-<section class="sec"><div class="wrap"><div class="sh rv"><span class="tag">How we work</span><h2>A clear path <em>from idea to glow.</em></h2></div><ol class="steps">
-<li class="rv"><b>01</b><h3>Discover</h3><p>We study the space, the people and the goals before choosing a single fixture.</p></li>
-<li class="rv"><b>02</b><h3>Design</h3><p>Concepts, layouts and calculations that balance mood, comfort and energy use.</p></li>
-<li class="rv"><b>03</b><h3>Build and supply</h3><p>Custom fixtures made to fit, plus trusted products sourced for the job.</p></li>
-<li class="rv"><b>04</b><h3>Install and automate</h3><p>Commissioning and smart control scenes so the space adapts through the day.</p></li></ol></div></section>
+    <section id="services" class="sec">
+        <div class="wrap">
+            <div class="sh rv"><span class="tag">What we offer</span>
+                <h2>Everything light, <em>under one roof.</em></h2>
+                <p>From the first sketch to the final control scene, one team takes care of your lighting end to end.
+                </p>
+            </div>
+            <div class="svc" id="svc"></div>
+        </div>
+    </section>
 
-<section id="projects" class="sec dark"><div class="wrap"><div class="sh rv"><span class="tag">Selected work</span><h2>Spaces we have <em>brought to life.</em></h2></div><div class="chips" id="chips"></div><div class="pg" id="pg"></div></div></section>
+    <section id="lab" class="sec dark">
+        <div class="wrap lab">
+            <div class="rv"><span class="tag">Light lab</span>
+                <h2>Feel the <em>difference.</em></h2>
+                <p>The same room feels completely different under different light. Drag the sliders to see how colour
+                    temperature and brightness change the mood.</p>
+                <label class="sl">Colour temperature <b id="kv">2700K</b><input type="range" id="kt" min="2200"
+                        max="6500" step="100" value="2700"></label>
+                <label class="sl">Brightness <b id="bv">80%</b><input type="range" id="br" min="10" max="100"
+                        value="80"></label>
+                <div class="mood" id="mood"></div>
+                <div class="pre"><button data-k="2400" data-b="55">Cosy dinner</button><button data-k="3500"
+                        data-b="95">Boutique retail</button><button data-k="4500" data-b="90">Focused
+                        work</button><button data-k="6200" data-b="100">Daylight</button></div>
+            </div>
+            <div class="room rv"><img src="assets/light-lab-room.jpg"
+                    alt="Boardroom with architectural oval pendant light used to demonstrate lighting moods"
+                    width="1024" height="682"><i class="tint" id="tint"></i><i class="dim" id="dim"></i></div>
+        </div>
+    </section>
 
-<section id="about" class="sec"><div class="wrap ab"><div class="rv"><span class="tag">About us</span><h2>An award-winning firm that <em>keeps exceeding expectations.</em></h2><p>Designers and developers working side by side, so the lighting you see on paper is the lighting you get on site.</p></div>
-<div class="stats rv"><!-- EDIT: replace these sample numbers with your real figures --><div><b data-n="639" data-s="+">0</b><span>Happy clients</span></div><div><b data-n="58" data-s="+">0</b><span>Design awards</span></div><div><b data-n="36" data-s="">0</b><span>Designers</span></div><div><b data-n="42" data-s="">0</b><span>Developers</span></div></div></div></section>
+    <section class="sec">
+        <div class="wrap">
+            <div class="sh rv"><span class="tag">How we work</span>
+                <h2>A clear path <em>from idea to glow.</em></h2>
+            </div>
+            <ol class="steps">
+                <li class="rv"><b>01</b>
+                    <h3>Discover</h3>
+                    <p>We study the space, the people and the goals before choosing a single fixture.</p>
+                </li>
+                <li class="rv"><b>02</b>
+                    <h3>Design</h3>
+                    <p>Concepts, layouts and calculations that balance mood, comfort and energy use.</p>
+                </li>
+                <li class="rv"><b>03</b>
+                    <h3>Build and supply</h3>
+                    <p>Custom fixtures made to fit, plus trusted products sourced for the job.</p>
+                </li>
+                <li class="rv"><b>04</b>
+                    <h3>Install and automate</h3>
+                    <p>Commissioning and smart control scenes so the space adapts through the day.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
 
-<section id="clients" class="sec dark"><div class="wrap"><div class="sh rv"><span class="tag">They love us</span><h2>Trusted by <em>great brands.</em></h2></div><div class="cg" id="cg"></div></div></section>
+    <section id="projects" class="sec dark">
+        <div class="wrap">
+            <div class="sh rv"><span class="tag">Selected work</span>
+                <h2>Spaces we have <em>brought to life.</em></h2>
+            </div>
+            <div class="chips" id="chips"></div>
+            <div class="pg" id="pg"></div>
+        </div>
+    </section>
 
-<section id="contact" class="sec"><div class="wrap ct"><div class="rv"><span class="tag">Contact</span><h2>Say <em>hi.</em></h2><p>Tell us about your space and we will get back to you with ideas.</p></div>
-<div class="fm rv" id="fm"><div class="r2"><label>Name<input id="n" autocomplete="name"></label><label>Email<input id="e" type="email" autocomplete="email"></label></div><div class="r2"><label>Phone (optional)<input id="p" inputmode="numeric" maxlength="10"></label><label>Project type<select id="t"><option>Design consulting</option><option>Custom fixtures</option><option>Sales</option><option>Automation</option><option>Something else</option></select></label></div><label>Tell us about your project<textarea id="m" rows="4"></textarea></label><div class="err" id="er" role="alert"></div><button class="btn" id="go">Send message</button><div class="ok" id="ok" hidden>Thank you! We have received your message and will reply soon.</div></div></div></section>
+    <section id="about" class="sec">
+        <div class="wrap ab">
+            <div class="rv"><span class="tag">About us</span>
+                <h2>An award-winning firm that <em>keeps exceeding expectations.</em></h2>
+                <p>Designers and developers working side by side, so the lighting you see on paper is the lighting you
+                    get on site.</p>
+            </div>
+            <div class="stats rv"><!-- EDIT: replace these sample numbers with your real figures -->
+                <div><b data-n="639" data-s="+">0</b><span>Happy clients</span></div>
+                <div><b data-n="58" data-s="+">0</b><span>Design awards</span></div>
+                <div><b data-n="36" data-s="">0</b><span>Designers</span></div>
+                <div><b data-n="42" data-s="">0</b><span>Developers</span></div>
+            </div>
+        </div>
+    </section>
 
-<footer><div class="wrap fw"><a class="logo" href="#top"><img class="logo-img" src="assets/lifeflo-logo.png" alt="LifeFlo Technologies"></a><nav><a href="#about">About us</a><a href="#projects">Projects</a><a href="catalogue.html">Catalogue</a><a href="#contact">Contact us</a></nav><p>© <span id="yr">2026</span> LifeFlo Technologies. All rights reserved.</p></div></footer>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project photo"><button id="lx" aria-label="Close">✕</button><figure><img id="li" alt=""><figcaption id="lc"></figcaption></figure></div>
-<script src="script.js?v=2"></script></body></html>
+    <section id="clients" class="sec dark">
+        <div class="wrap">
+            <div class="sh rv"><span class="tag">They love us</span>
+                <h2>Trusted by <em>great brands.</em></h2>
+            </div>
+            <div class="cg" id="cg"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="sec">
+        <div class="wrap ct">
+            <div class="rv"><span class="tag">Contact</span>
+                <h2>Say <em>hi.</em></h2>
+                <p>Tell us about your space and we will get back to you with ideas.</p>
+            </div>
+            <div class="fm rv" id="fm">
+                <div class="r2"><label>Name<input id="n" autocomplete="name"></label><label>Email<input id="e"
+                            type="email" autocomplete="email"></label></div>
+                <div class="r2"><label>Phone (optional)<input id="p" inputmode="numeric"
+                            maxlength="10"></label><label>Project type<select id="t">
+                            <option>Design consulting</option>
+                            <option>Custom fixtures</option>
+                            <option>Sales</option>
+                            <option>Automation</option>
+                            <option>Something else</option>
+                        </select></label></div><label>Tell us about your project<textarea id="m"
+                        rows="4"></textarea></label>
+                <div class="err" id="er" role="alert"></div><button class="btn" id="go">Send message</button>
+                <div class="ok" id="ok" hidden>Thank you! We have received your message and will reply soon.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap fw"><a class="logo" href="#top"><img class="logo-img" src="assets/lifeflo-logo.png"
+                    alt="LifeFlo Technologies"></a>
+            <nav><a href="#about">About us</a><a href="#projects">Projects</a><a href="catalogue.html">Catalogue</a><a
+                    href="#contact">Contact us</a></nav>
+            <p>© <span id="yr">2026</span> LifeFlo Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project photo"><button id="lx"
+            aria-label="Close">✕</button>
+        <figure><img id="li" alt="">
+            <figcaption id="lc"></figcaption>
+        </figure>
+    </div>
+    <script src="script.js?v=3"></script>
+</body>
+
+</html>

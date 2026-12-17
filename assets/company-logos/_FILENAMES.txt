@@ -13,7 +13,7 @@ clean-harbors.png    <- Clean Harbors
 hsbc.png    <- HSBC
 vanguard.png    <- Vanguard
 wework.png    <- Wework
-cortiva.png    <- Cortiva
+corteva-logo.jpg    <- Corteva
 fabex.png    <- Fabex
 deloitte.png    <- Deloitte
 dollar.png    <- Dollar
