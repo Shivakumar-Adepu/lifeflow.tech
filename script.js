@@ -5,9 +5,18 @@ document.addEventListener("error",e=>{const t=e.target;if(!t||t.tagName!=="IMG")
 const SV=[["Design","Lighting design consulting that turns your vision into a plan.","1513506003901-1e6a229e2d15","pendant,lighting"],["Custom fixtures","One-of-a-kind fixtures made to fit your space and story.","1507473885765-e6ed057f782c","lamp,fixture"],["Sales","Quality luminaires and controls from brands we trust.","1550985616-10810253b84d","lightbulbs"],["Automation","Smart scenes and controls that adapt light to the moment.","1558002038-1055907df827","smarthome"],["Projects","See how our work comes to life across spaces.","1486406146926-c627a92ad1ab","architecture,night"]];
 $("svc").innerHTML=SV.map((s,i)=>`<article class="sv rv"><img src="${U(s[2],900)}" data-fb="${FB(s[3],i+20)}" alt="${s[0]}" loading="lazy" width="900" height="700"><div><h3>${s[0]}</h3><p>${s[1]}</p></div></article>`).join("");
 
-const PJ=[["Hotel lobby","Indoor","1566073771259-6a8506099945","hotel,lobby"],["Fine dining room","Indoor","1517248135467-4c7edcad34c4","restaurant,interior"],["Family living room","Indoor","1513694203232-719a280e022f","livingroom"],["Pendant feature wall","Indoor","1513506003901-1e6a229e2d15","pendant,lights"],["Modern workspace","Indoor","1497366216548-37526070297c","office,interior"],["Façade at night","Outdoor","1486406146926-c627a92ad1ab","building,night"]];
+const PJ=[
+  ["Hotel lobby","Indoor","1566073771259-6a8506099945","hotel,lobby"],
+  ["Fine dining room","Indoor","1517248135467-4c7edcad34c4","restaurant,interior"],
+  ["Family living room","Indoor","1513694203232-719a280e022f","livingroom"],
+  ["Pendant feature wall","Indoor","1513506003901-1e6a229e2d15","pendant,lights"],
+  ["Modern workspace","Indoor","1497366216548-37526070297c","office,interior"],
+  ["Façade at night","Outdoor","1486406146926-c627a92ad1ab","building,night"],
+  ...["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpeg","08.jpeg","09.jpeg","10.jpeg","11.jpeg","12.jpeg","13.jpeg","14.jpeg","15.jpeg","16.jpeg","17.jpeg","18.jpeg","19.jpeg","20.jpeg","21.jpeg","22.jpeg","23.jpeg","24.jpeg","25.jpeg","26.jpeg","27.jpeg","28.jpeg","29.jpeg","30.jpeg","31.jpeg","32.jpeg","33.jpeg","34.jpeg","36.jpeg","37.jpeg","38.jpeg","39.jpeg","40.jpeg","41.jpeg"].map(f=>["Indoor","Indoor",`assets/projects/indoor/indoor-${f}`]),
+  ...["01.jpeg","02.jpeg","03.jpeg","04.jpeg","05.jpeg","06.jpeg","07.jpeg","08.jpeg","09.jpeg","10.jpeg"].map(f=>["Outdoor","Outdoor",`assets/projects/outdoor/outdoor-${f}`])
+];
 const cats=["All",...new Set(PJ.map(p=>p[1]))];let cur="All";
-function pj(){$("pg").innerHTML="";PJ.filter(p=>cur=="All"||p[1]==cur).forEach((p,i)=>{const b=document.createElement("button");b.className="pj";b.innerHTML=`<img src="${U(p[2],800)}" data-fb="${FB(p[3],i+40)}" alt="${p[0]}" loading="lazy" width="800" height="1000"><span><small>${p[1]}</small>${p[0]}</span>`;b.onclick=()=>{$("li").src=U(p[2],1600);$("li").dataset.fb=FB(p[3],i+40,1600,1000);delete $("li").dataset.tried;$("li").alt=p[0];$("lc").textContent=p[0]+" · "+p[1];$("lb").classList.add("on")};$("pg").appendChild(b)})}
+function pj(){$("pg").innerHTML="";PJ.filter(p=>cur=="All"||p[1]==cur).forEach((p,i)=>{const loc=p[2].startsWith("assets/"),src=loc?p[2]:U(p[2],800),full=loc?p[2]:U(p[2],1600),fb=p[3]?` data-fb="${FB(p[3],i+40)}"`:"";const b=document.createElement("button");b.className="pj";b.innerHTML=`<img src="${src}"${fb} alt="${p[0]}" loading="lazy" width="800" height="1000"><span><small>${p[1]}</small></span>`;b.onclick=()=>{$("li").src=full;if(p[3])$("li").dataset.fb=FB(p[3],i+40,1600,1000);else delete $("li").dataset.fb;delete $("li").dataset.tried;$("li").alt=p[0];$("lc").textContent=p[1];$("lb").classList.add("on")};$("pg").appendChild(b)})}
 $("chips").innerHTML="";cats.forEach(c=>{const b=document.createElement("button");b.textContent=c;b.className=c==cur?"on":"";b.onclick=()=>{cur=c;[...$("chips").children].forEach(x=>x.classList.toggle("on",x==b));pj()};$("chips").appendChild(b)});pj();
 $("lb").onclick=e=>{if(e.target.id!="li")$("lb").classList.remove("on")};document.addEventListener("keydown",e=>{if(e.key=="Escape")$("lb").classList.remove("on")});
 
